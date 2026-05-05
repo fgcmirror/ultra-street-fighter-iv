@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "entries": {
+    ".google-analytics.com/ga.js": {
+      "first": "2026-05-05T10:44:06Z",
+      "last": "2026-05-05T10:44:06Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "css/sfxtk/ie.css": {
+      "first": "2026-05-05T10:44:10Z",
+      "last": "2026-05-05T10:44:10Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "de/sfxtk/index.html": {
+      "first": "2026-05-05T10:44:12Z",
+      "last": "2026-05-05T10:44:12Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "es/sfxtk/index.html": {
+      "first": "2026-05-05T10:44:13Z",
+      "last": "2026-05-05T10:44:13Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "flash/swf/expressInstall.swf": {
+      "first": "2026-05-05T10:44:14Z",
+      "last": "2026-05-05T10:44:14Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "fr/sfxtk/index.html": {
+      "first": "2026-05-05T10:44:16Z",
+      "last": "2026-05-05T10:44:16Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "it/sfxtk/index.html": {
+      "first": "2026-05-05T10:44:35Z",
+      "last": "2026-05-05T10:44:35Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "sf3s/index.html": {
+      "first": "2026-05-05T10:44:36Z",
+      "last": "2026-05-05T10:44:36Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "ssfiv3d/index.html": {
+      "first": "2026-05-05T10:44:37Z",
+      "last": "2026-05-05T10:44:37Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "uk/sfxtk/index.html": {
+      "first": "2026-05-05T10:44:39Z",
+      "last": "2026-05-05T10:44:39Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "us/sfxtk/index.html": {
+      "first": "2026-05-05T10:44:42Z",
+      "last": "2026-05-05T10:44:42Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "us/ssfiv3d/index.html": {
+      "first": "2026-05-05T10:44:43Z",
+      "last": "2026-05-05T10:44:43Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    },
+    "us/ssfivae/index.html": {
+      "first": "2026-05-05T10:44:45Z",
+      "last": "2026-05-05T10:44:45Z",
+      "n_attempts": 1,
+      "last_status": "miss",
+      "kind": "fill"
+    }
+  }
+}

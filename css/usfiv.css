@@ -1,0 +1,185 @@
+/*Globals */
+body{background-color: #ca8101; background-image: url('http://static.capcom.com/unity/skins/USFBackground.jpg'); color:#ca8100; background-repeat:no-repeat; background-position: top center;}
+a {text-decoration: none;}
+div#at15s_inner {z-index: 9999;}
+
+/* Error Messages & Notices */
+body#error-page {background-color: #000; background-image: none;}
+div#error-page-logo {position: relative; padding-top: 40px;}
+div#error-page { height:400px; width:600px; margin: 0px auto 0px auto; padding:0px 40px 40px 40px; background-image:url(../img/ehonda-error.gif); background-position: bottom center; background-repeat: no-repeat; position:relative; }
+div#error-message {padding: 170px 0px 0px 260px; text-align: left;}
+div#error-message h1 {color:#0092c6; font-size: 22px;}
+body#error-page a {color:#0092c6;}
+body#error-page a:hover {color:#FF0000;}
+
+/*Main Container*/
+div#main-container {margin:0px auto 0px auto; width:985px; position: relative; overflow: hidden; height:1%; background:url('../img/ssivae/background-tile.png'); background-repeat: repeat; padding:0px 1px 1px 1px; -moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc);}
+div#gutter-images {position: absolute; z-index: 10; left:50%; margin-left:-650px; top:490px; width:1300px; text-align: right;}
+
+/*Select Language Layout */
+div#languages-wrap {width: 485px; text-align: center; position:relative; margin:150px auto 0px auto; height:180px; background-color: #000; padding:20px 0px 0px 0px;}
+div#languages-wrap ul#languages {margin:0px auto 0px auto; width:485px; position: relative; overflow: hidden; height:1%; padding:20px 0px 20px 0px;}
+div#languages-wrap ul#languages li {text-align:center; width:50px; float:left;list-style: none; padding-left:10px;}
+div#languages-wrap p {color:#FFF; padding:10px 0px 0px 0px;}
+
+/*Header */
+div#main-header-container {float:left; position: relative; width:985px; height:150px; background:url('../img/ssivae/header-background.png'); background-repeat:no-repeat; background-position: top center; }
+h1#main-logo {position: absolute; width:200px; top:0px; left:50%; margin-left:-100px; z-index: 2; height:120px; text-align: center;}
+div#header-sharethis-wrap {float:right; position: relative; padding: 10px 100px 0px 0px; margin: 0px; }
+ul#header-international {float:right; position: relative; padding: 10px 60px 0px 0px; margin: 0px; clear: right;}
+ul#header-international li {float:left; position: relative; list-style: none; padding: 2px;}
+ul#header-social-icons{float:right; position: relative; padding: 10px 65px 0px 0px; margin: 0px; clear: right;}
+ul#header-social-icons li {float:left; position: relative; list-style: none; padding: 2px;}
+div#header-fbook-like {float:left; position: relative; width:300px; padding:30px 0px 0px 60px; text-align: left; }
+
+/*Gameplay Container */
+div#gameplay-container {float:left; position: relative; width:985px;  padding:0px 0px 18px 18px;}
+div#gameplay-wrap {float:left; position: relative; width:949px; padding:0px; background-color:#EEE; -moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc);}
+ul#gameplay-menu {float:left; width:100%; background-color: #53183A; padding: 0px; margin: 0px; text-align: left;}
+ul#gameplay-menu li {float:left; position: relative; text-align: left; list-style: none; margin: 0px; padding: 0px;}
+ul#gameplay-menu li.active {background:url('../img/ssivae/menu-arrow-bg.png'); background-position:top center; background-repeat: no-repeat;}
+ul#gameplay-menu li.active a {color: #ffa800;}
+ul#gameplay-menu li a {float:left; position: relative; padding:15px 30px 10px 15px; color: #FFF; font-family: sans-serif; font-size: 14px; text-transform: uppercase; font-weight: bold; cursor: pointer;}
+ul#gameplay-menu li a:hover {color: #ffa800;}
+div#gameplay-feature-wrap {float:left; position:relative; width:934px; padding:15px 0px 0px 15px; }
+div#gameplay-feature-image {float:left; position: relative; width:914px;}
+div.gameplay-menu-wrap {float:left; position:relative; padding:10px 0px 0px 0px; width:914px; text-align: center; }
+ul#gameplay-feature-images {float: left; position: relative;}
+ul#gameplay-feature-images li {list-style: none;}
+div#video-cont {float:left; position: relative;}
+object#player {float:left; position: relative; padding: 0px; margin: 0px;}
+ul.feature-thumbs {margin:0px auto 0px auto; width:800px; height:110px; position: relative; overflow: hidden; padding:0px;}
+ul.feature-thumbs li {float:left; position: relative; padding: 10px 10px 20px 10px; margin:0px; height:76px; list-style: none;}
+ul.feature-thumbs li a {float:left; position: relative; border:2px solid #333; height:76px;}
+ul.feature-thumbs li a.active {border:2px solid #ffa800;}
+ul.feature-thumbs li a:hover {border:2px solid #ffa800;}
+div#items {position: absolute; left:0px;}
+a#right, a#left {position: absolute; bottom:40px; cursor: pointer;}
+a#right {right:0px;}
+a#left {left:0px;}
+
+/*Where to Buy */
+div#wheretobuy-wrap {float:left; position: relative; width:939px;  background-color:#EEE; border:5px solid #FFF; -moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc); margin-top: 20px;}
+h2#wheretobuy-head2 {color: #315a9b; font-size: 22px; text-transform: uppercase; font-family: sans-serif; padding:10px 0px 0px 0px;}
+h3#wheretobuy-head3 {color:#666; font-size: 18px; text-transform: normal; font-family: sans-serif; padding:5px 0px 20px 0px; font-weight: lighter;}
+div.wheretobuy-wide {float:left; position: relative; width:340px;}
+div#wheretobuy-box {float:left; position:relative; padding:0px 0px 10px 0px;}
+div#wheretobuy-wide h4 {font-family:sans-serif; font-size: 12px; color:#666; font-weight: bold;}
+h4.blue {color:#315a9b; font-size: 18px;}
+div#wheretobuy-wide h5 {font-family:sans-serif; font-size: 12px; color:#666; font-weight: normal;}
+ul.wheretobuy-list {padding: 0px; margin: 0px;}
+ul.wheretobuy-list li {list-style: none; padding:0px 0px 0px 0px; background-color: #FFF; width:160px; margin: 5px auto 5px auto;}
+ul.wheretobuy-list-narrow {padding: 0px; margin: 0px 0px 0px 35px;}
+ul.wheretobuy-list-narrow li {list-style: none; padding:10px; background-color: #FFF; width:100px; height:50px; float: left; overflow: hidden; margin: 5px 10px 5px 10px;}
+
+
+/*Facebook Like Box Wrap */
+div#facebook-wrap {float:left; position: relative; width:312px; height:305px; padding:0px; background-color:#EEE; -moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc); margin-top: 20px;}
+h2#facebook-header{float: left; width: 100%; text-align: left; padding:10px 0px 10px 0px; text-indent: 10px; color: #666; font-famil:sans-serif; background-color: #FFF; text-transform: uppercase; font-size: 12px;}
+div#facebook-like-wrap {float: left; text-align: left; padding:10px 0px 0px 10px;}
+
+/* Youtube Channels */
+div#yt_channels {
+float: left;
+height: 138px;
+margin-top: 20px;
+padding: 0 0 0 10px;
+width: 300px;
+}
+div#yt_channels a {
+}
+div#sf_yt_channel {
+background: url("../img/usfiv/sf_yt_ch.jpg") no-repeat scroll 0 0 transparent;
+border-radius: 5px;
+height: 138px;
+width: 138px;
+float: left;
+-moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc);
+}
+div#cf_yt_channel {
+background: url("../img/usfiv/cf_yt_ch.jpg") no-repeat scroll 0 0 transparent;
+border-radius: 5px;
+height: 138px;
+margin: 0 0 0 15px;
+float: left;
+width: 138px;
+-moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc);
+}
+
+
+/* Key Features Wrap */
+div#keyfeatures-wrap {float:left; position: relative; width:628px; padding:0px; margin: 20px 0px 0px 10px; background-color:#EEE; -moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc);}
+h2#keyfeatures-header{float: left; width: 100%; text-align: left; padding:10px 0px 10px 0px; text-indent: 10px; color: #666; font-famil:sans-serif; background-color: #FFF; text-transform: uppercase; font-size: 12px;}
+h3#keyfeatures-logo {float:left; width:628px; padding:10px 0px 10px 0px; margin: 0px; text-align: center;}
+p#keyfeatures-p {float:left; width: 600px; padding:10px 0px 0px 15px; position: relative; text-align: left; font-size: 12px; font-family: sans-serif; color:#000;}
+ul#key-features-list{float:left; position:relative; width:600px; padding: 10px 0px 0px 15px; margin: 0px; text-align: left; font-size: 12px;}
+ul#key-features-list li {float:left; width:600px; list-style:inside; color: #3A1128; padding-bottom: 10px;}
+ul#key-features-list li strong {font-weight: bold; font-style: italic;}
+
+/*Product Family Wrap */
+div#prodfamily-wrap {float:left; position: relative; width:949px; padding:0px; background-color:#EEE; -moz-box-shadow: 0px 0px 10px #666; -webkit-box-shadow: 0px 0px 10px #666; box-shadow: 0px 0px 10px #666; behavior: url(../PIE.htc); margin-top: 20px;}
+h2#prodfamily-header{float: left; width: 100%; text-align: left; padding:10px 0px 10px 0px; text-indent: 10px; color: #666; font-famil:sans-serif; background-color: #FFF; text-transform: uppercase; font-size: 12px;}
+ul#product-family-list { float:left; position: relative; width:949px; padding: 20px 0px 20px 0px; margin: 0px;}
+ul#product-family-list li {float:left; position: relative; width:135px; height:100px; background: url('../img/ssivae/prod-fam-bg.png'); background-position: center center; background-repeat: no-repeat; list-style: none;}
+
+/*Footer Wrap */
+div#footer-wrap{margin:0px auto 0px auto; width:985px; position:relative; height:350px;background-color:#000;}
+div#footer-images {float:left; position: relative; width:985px; height:200px; text-align: center;}
+div#footer-images img {padding: 40px 40px 0px 40px;}
+div#footer-copy {float:left; position:relative; width:985px; text-align:center;font-size: 12px; color:#FFF; text-transform: uppercase; padding:20px 0px 0px 0px}
+div#footer-copy a {color:#FFF; text-decoration: underline; padding:0px 10px 0px 10px;}
+
+ul.footer-list {width:985px; position: relative;  padding: 0px; float: left;}
+ul.footer-list#last {position: relative; padding: 0px 0px 0px 150px; float: left;}
+ul.footer-list li {float: left;  position: relative; list-style: none;}
+
+
+/* Preorder Goodness */
+div#preorder-wrap {
+    background-color: #EEEEEE;
+    box-shadow: 0 0 10px #666666;
+    float: left;
+    padding: 0;
+    margin: 15px 0 0;
+    position: relative;
+    width: 949px;
+}
+
+.preorder-wrap-bg {
+   background: transparent url(../img/usfiv/preorder-bg.jpg) no-repeat 0 0;
+    height: 272px;
+    overflow: hidden;
+}
+
+#tabs{float:right; width:410px; margin:0;}
+#tabs ul{float:right;background:none;width:410px;height:30px;padding:0px;}
+#tabs li{margin-left:8px;list-style:none;}
+#tabs li{display:inline;}
+#tabs li,#tabs li a{float:left;}
+#tabs ul li.active{border-top:2px #FFFF66 solid;background:#FFFFCC;}
+#tabs ul li.active a{color:#333333;}
+#tabs div{ background:none; clear:both;padding:0;min-height:200px;}
+#tabs div h3{margin-bottom:12px; color:#000;text-transform:uppercase; text-align: left;}
+#tabs div p{color: #000000;font-family: inherit;font-size: 120%;font-weight: bold;line-height: 100%;text-align: left;margin: 0px;}
+#tabs div p b {color: #00008B;}
+#tabs ul li a{ text-decoration:none; padding:0px; color:#000;font-weight:bold;}
+.retail_links { float:right; background:none; width:410px; padding:0px; margin: 5px 0; }
+.retail_links li {list-style:none;float: left;height: 30px;}
+.retail_links li img {width: 100px;border: 0px;}
+
+
+/*
+     FILE ARCHIVED ON 12:24:51 Aug 01, 2014 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 10:01:11 May 05, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.281
+  load_resource: 40.272
+  PetaboxLoader3.resolve: 33.951
+  PetaboxLoader3.datanode: 5.521
+*/

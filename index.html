@@ -1,0 +1,366 @@
+<!doctype html>
+<!--[if lt IE 7 ]> <html lang="en" class="no-js ie6"> <![endif]-->
+<!--[if IE 7 ]>    <html lang="en" class="no-js ie7"> <![endif]-->
+<!--[if IE 8 ]>    <html lang="en" class="no-js ie8"> <![endif]-->
+<!--[if IE 9 ]>    <html lang="en" class="no-js ie9"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en" class="no-js">
+<!--<![endif]-->
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<title>Ultra Street Fighter IV</title>
+<meta name="description" content="">
+<meta name="author" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/ssfivaebase.css?v=103">
+<link rel="stylesheet" href="css/usfiv.css?v=103">
+<link rel="stylesheet" type="text/css" href="css/prettyPhoto.css?v=1" />	
+</head>
+
+<body class="us">
+
+
+<script type="text/javascript" src="http://static.capcom.com/navbar/toolbar.min.js"></script>
+<link rel='stylesheet' type='text/css' href='http://static.capcom.com/navbar/navbar_default.css' />
+<script type="text/javascript">
+document.cb_noshow=true;
+document.cb_lang_urls = {'us':'/us/','es':'/es/','uk':'/uk','fr':'/fr/','de':'/de','it':'/it/'};
+//PreOrder Tabbing
+$capcom(document).ready(function(){
+        $capcom('#tabs div').hide();
+        $capcom('#tabs div:first').show();
+        $capcom('#tabs ul li:first').addClass('active');
+        $capcom('#tabs ul li a').click(function(){
+           if( !$capcom(this).attr('href').match("^javascript") ) {
+                $capcom('#tabs ul li').removeClass('active');
+                $capcom(this).parent().addClass('active');
+                var currentTab = $capcom(this).attr('href');
+                $capcom('#tabs div').hide();
+                $capcom(currentTab).show();
+                return false;
+           }
+        });
+});
+</script>
+
+<div id="main-container">
+	<div id="main-header-container">
+		<h1 id="main-logo"><a href="#"><img src="img/usfiv/usfiv-logo.png"></a></h1>
+		<div id="header-fbook-like"><iframe src="http://www.facebook.com/plugins/like.php?href=http%3A%2F%2Fwww.facebook.com%2Fstreetfighter&amp;layout=standard&amp;show_faces=true&amp;width=300&amp;action=like&amp;colorscheme=light&amp;height=180" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:300px; height:180px;" allowTransparency="true"></iframe></div>
+		<div id="header-sharethis-wrap"><a class="addthis_button" href="http://www.addthis.com/bookmark.php?v=250&amp;pubid=ammirati"  addthis:url="http://www.streetfighter.com" addthis:title="Super Street Fighter IV - Arcade Edition" addthis:description="Super Street Fighter IV - Arcade Edition"><img src="http://s7.addthis.com/static/btn/sm-share-en.gif" width="83" height="16" alt="Bookmark and Share" style="border:0"/></a></div>
+		<ul id="header-social-icons">
+			<li><a href="http://www.facebook.com/streetfighter"><img src="img/ssivae/facebook.png"></a></li>
+			<li><a href="http://twitter.com/#!/Capcom_Unity"><img src="img/ssivae/twitter.png"></a></li>
+			<li><a href="http://www.youtube.com/user/CapcomUnityVideos"><img src="img/ssivae/youtube.png"></a></li>
+			<li><a href="http://www.capcom-unity.com/street_fighter"><img src="img/ssivae/capcomunity.png"></a></li>
+		</ul>	
+	</div>
+	<div id="gameplay-container">
+		<div id="gameplay-wrap">			
+			<ul id="gameplay-menu">
+				<li id="videos" class="active"><a href="./">videos</a></li>
+				<li id="screenshots"><a href="./">screenshots</a></li>
+				<li id="community"><a href="http://www.capcom-unity.com/street_fighter" target="_blank">Community</a></li>
+			</ul>
+			<div id="gameplay-feature-wrap">
+				<div id="video-cont" class="visible">
+					<iframe id="video-player" width="913" height="550" src="http://www.youtube.com/embed/1UVwJTm2GcY?wmode=transparent&rel=0&amp;hd=1" frameborder="0" allowfullscreen></iframe>
+					<div class="gameplay-menu-wrap">					
+						<ul id="thumbs-video" class="feature-thumbs">
+                                                  <li><a href="http://www.youtube.com/watch?v=1UVwJTm2GcY&feature=youtube_gdata_player" target="_blank" class="active"><img id="1UVwJTm2GcY" title="" src="img/usfiv/launch-thumb.jpg" width="135" height="76" /></a></li>
+                                                  <li><a href="http://www.youtube.com/watch?v=_UflUTyIii0&feature=youtube_gdata_player" target="_blank" class=""><img id="_UflUTyIii0" title="" src="img/usfiv/preorder-thumb.jpg" width="135" height="76" /></a></li>
+                                                  <li><a href="http://www.youtube.com/watch?v=dC-Hl33Xqpk&feature=youtube_gdata_player" target="_blank" class=""><img id="dC-Hl33Xqpk" title="" src="img/usfiv/decapre-thumb.jpg" width="135" height="76" /></a></li>
+                                                  <li><a href="http://www.youtube.com/watch?v=OOhECaPwsho&feature=youtube_gdata_player" target="_blank" class=""><img id="OOhECaPwsho" title="" src="img/usfiv/edition-thumb.jpg" width="135" height="76" /></a></li>
+                                                  <li><a href="http://www.youtube.com/watch?v=6QGEWMdkQhg&feature=youtube_gdata_player" target="_blank" class=""><img id="6QGEWMdkQhg" title="" src="img/usfiv/trailer02-thumb.jpg" width="135" height="76" /></a></li>
+						  <li><a href="http://www.youtube.com/watch?v=AM0BbPcSAgw&feature=youtube_gdata_player" target="_blank" class=""><img id="AM0BbPcSAgw" title="" src="img/usfiv/announcement-thumb.jpg" width="135" height="76" /></a></li>
+						</ul>					
+					</div>
+				</div>
+				<div id="screenshots-cont" class="hidden">
+					<div id="gameplay-feature-image">
+						<ul id="gameplay-feature-images">
+
+							<li class="visible" id="large-3-1"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-01.jpg"></li>
+							<li class="hidden"  id="large-3-2"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-02.jpg"></li>
+							<li class="hidden"  id="large-3-3"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-03.jpg"></li>
+							<li class="hidden"  id="large-3-4"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-04.jpg"></li>
+							<li class="hidden"  id="large-3-5"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-05.jpg"></li>
+							<li class="hidden"  id="large-3-6"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-06.jpg"></li>
+							<li class="hidden"  id="large-3-7"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-07.jpg"></li>
+							<li class="hidden"  id="large-3-8"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-08.jpg"></li>
+							<li class="hidden"  id="large-3-9"><img  src="img/usfiv/screenshots/USFIV_Review_Screens-09.jpg"></li>
+							<li class="hidden"  id="large-3-10"><img src="img/usfiv/screenshots/USFIV_Review_Screens-10.jpg"></li>
+							<li class="hidden"  id="large-3-11"><img src="img/usfiv/screenshots/USFIV_Review_Screens-11.jpg"></li>
+
+							<li class="hidden" id="large-2-1"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-01.jpg"></li>
+							<li class="hidden" id="large-2-2"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-02.jpg"></li>
+							<li class="hidden" id="large-2-3"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-03.jpg"></li>
+							<li class="hidden" id="large-2-4"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-04.jpg"></li>
+							<li class="hidden" id="large-2-5"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-05.jpg"></li>
+							<li class="hidden" id="large-2-6"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-06.jpg"></li>
+							<li class="hidden" id="large-2-7"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-07.jpg"></li>
+							<li class="hidden" id="large-2-8"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-08.jpg"></li>
+							<li class="hidden" id="large-2-9"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-09.jpg"></li>
+							<li class="hidden" id="large-2-10"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-10.jpg"></li>
+							<li class="hidden" id="large-1-1"><img src="img/usfiv/screenshots/usfiv-1-01.jpg"></li>
+							<li class="hidden" id="large-1-2"><img src="img/usfiv/screenshots/usfiv-1-02.jpg"></li>
+							<li class="hidden" id="large-1-3"><img src="img/usfiv/screenshots/usfiv-1-03.jpg"></li>
+							<li class="hidden" id="large-1-4"><img src="img/usfiv/screenshots/usfiv-1-04.jpg"></li>
+							<li class="hidden" id="large-1-5"><img src="img/usfiv/screenshots/usfiv-1-05.jpg"></li>
+							<li class="hidden" id="large-1-6"><img src="img/usfiv/screenshots/usfiv-1-06.jpg"></li>
+							<li class="hidden" id="large-1-7"><img src="img/usfiv/screenshots/usfiv-1-07.jpg"></li>
+							<li class="hidden" id="large-1-8"><img src="img/usfiv/screenshots/usfiv-1-08.jpg"></li>
+							<li class="hidden" id="large-1-9"><img src="img/usfiv/screenshots/usfiv-1-09.jpg"></li>
+							<li class="hidden" id="large-1-10"><img src="img/usfiv/screenshots/usfiv-1-10.jpg"></li>
+							<li class="hidden" id="large-1-11"><img src="img/usfiv/screenshots/usfiv-1-11.jpg"></li>
+							<li class="hidden" id="large-1-12"><img src="img/usfiv/screenshots/usfiv-1-12.jpg"></li>
+							<li class="hidden" id="large-1"><img src="img/usfiv/screenshots/usfiv-01.jpg"></li>
+							<li class="hidden" id="large-2"><img src="img/usfiv/screenshots/usfiv-02.jpg"></li>
+                                                        <li class="hidden" id="large-3"><img src="img/usfiv/screenshots/usfiv-03.jpg"></li>
+                                                        <li class="hidden" id="large-4"><img src="img/usfiv/screenshots/usfiv-04.jpg"></li>
+                                                        <li class="hidden" id="large-5"><img src="img/usfiv/screenshots/usfiv-05.jpg"></li>
+                                                        <li class="hidden" id="large-6"><img src="img/usfiv/screenshots/usfiv-06.jpg"></li>
+                                                        <li class="hidden" id="large-7"><img src="img/usfiv/screenshots/usfiv-07.jpg"></li>
+                                                        <li class="hidden" id="large-8"><img src="img/usfiv/screenshots/usfiv-08.jpg"></li>
+                                                        <li class="hidden" id="large-9"><img src="img/usfiv/screenshots/usfiv-09.jpg"></li>
+                                                        <li class="hidden" id="large-10"><img src="img/usfiv/screenshots/usfiv-10.jpg"></li>
+                                                        <li class="hidden" id="large-11"><img src="img/usfiv/screenshots/usfiv-11.jpg"></li>
+                                                        <li class="hidden" id="large-12"><img src="img/usfiv/screenshots/usfiv-12.jpg"></li>
+						</ul>
+					</div>
+					<div class="gameplay-menu-wrap">		 
+						<a id="right" class="visible"><img src="img/ssivae/arrow-right.png"></a>
+						<a id="left" class="hidden"><img src="img/ssivae/arrow-left.png"></a>
+						<ul id="thumbs-screenshot" class="feature-thumbs screenshots">						
+							<div id="items">
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-01.jpg" class="active" id="3-1"><img src="img/usfiv/screenshots/USFIV_Review_Screens-01.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-02.jpg"  id="3-2"><img src="img/usfiv/screenshots/USFIV_Review_Screens-02.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-03.jpg"  id="3-3"><img src="img/usfiv/screenshots/USFIV_Review_Screens-03.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-04.jpg"  id="3-4"><img src="img/usfiv/screenshots/USFIV_Review_Screens-04.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-05.jpg"  id="3-5"><img src="img/usfiv/screenshots/USFIV_Review_Screens-05.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-06.jpg"  id="3-6"><img src="img/usfiv/screenshots/USFIV_Review_Screens-06.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-07.jpg"  id="3-7"><img src="img/usfiv/screenshots/USFIV_Review_Screens-07.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-08.jpg"  id="3-8"><img src="img/usfiv/screenshots/USFIV_Review_Screens-08.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-09.jpg"  id="3-9"><img src="img/usfiv/screenshots/USFIV_Review_Screens-09.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-10.jpg" id="3-10"><img src="img/usfiv/screenshots/USFIV_Review_Screens-10.thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV_Review_Screens-11.jpg" id="3-11"><img src="img/usfiv/screenshots/USFIV_Review_Screens-11.thumb.jpg"></a></li>
+
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-01.jpg"  id="2-1"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-01-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-02.jpg"  id="2-2"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-02-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-03.jpg"  id="2-3"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-03-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-04.jpg"  id="2-4"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-04-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-05.jpg"  id="2-5"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-05-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-06.jpg"  id="2-6"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-06-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-07.jpg"  id="2-7"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-07-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-08.jpg"  id="2-8"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-08-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-09.jpg"  id="2-9"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-09-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/USFIV-Decapre-Screenshot-10.jpg" id="2-10"><img src="img/usfiv/screenshots/USFIV-Decapre-Screenshot-10-thumb.jpg"></a></li>
+
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-01.jpg" id="1-1"><img src="img/usfiv/screenshots/usfiv-1-01-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-02.jpg" id="1-2"><img src="img/usfiv/screenshots/usfiv-1-02-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-03.jpg" id="1-3"><img src="img/usfiv/screenshots/usfiv-1-03-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-04.jpg" id="1-4"><img src="img/usfiv/screenshots/usfiv-1-04-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-05.jpg" id="1-5"><img src="img/usfiv/screenshots/usfiv-1-05-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-06.jpg" id="1-6"><img src="img/usfiv/screenshots/usfiv-1-06-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-07.jpg" id="1-7"><img src="img/usfiv/screenshots/usfiv-1-07-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-08.jpg" id="1-8"><img src="img/usfiv/screenshots/usfiv-1-08-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-09.jpg" id="1-9"><img src="img/usfiv/screenshots/usfiv-1-09-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-10.jpg" id="1-10"><img src="img/usfiv/screenshots/usfiv-1-10-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-11.jpg" id="1-11"><img src="img/usfiv/screenshots/usfiv-1-11-thumb.jpg"></a></li>
+					                        <li><a href="img/usfiv/screenshots/usfiv-1-12.jpg" id="1-12"><img src="img/usfiv/screenshots/usfiv-1-12-thumb.jpg"></a></li>
+								<li><a href="img/usfiv/screenshots/usfiv-01.jpg" id="1"><img src="img/usfiv/screenshots/usfiv-01-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-02.jpg" id="2"><img src="img/usfiv/screenshots/usfiv-02-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-03.jpg" id="3"><img src="img/usfiv/screenshots/usfiv-03-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-04.jpg" id="4"><img src="img/usfiv/screenshots/usfiv-04-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-05.jpg" id="5"><img src="img/usfiv/screenshots/usfiv-05-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-06.jpg" id="6"><img src="img/usfiv/screenshots/usfiv-06-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-07.jpg" id="7"><img src="img/usfiv/screenshots/usfiv-07-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-08.jpg" id="8"><img src="img/usfiv/screenshots/usfiv-08-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-09.jpg" id="9"><img src="img/usfiv/screenshots/usfiv-09-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-10.jpg" id="10"><img src="img/usfiv/screenshots/usfiv-10-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-11.jpg" id="11"><img src="img/usfiv/screenshots/usfiv-11-thumb.jpg"></a></li>
+                                                                <li><a href="img/usfiv/screenshots/usfiv-12.jpg" id="12"><img src="img/usfiv/screenshots/usfiv-12-thumb.jpg"></a></li>
+							</div>
+						</ul>						
+					</div>
+				</div>	
+			</div>	
+		</div>
+
+                <div id="preorder-wrap">
+
+                        <div class="preorder-wrap-bg">
+                                <div id="tabs">
+                                   <ul>
+                                     <li style="visibility: hidden;"><a href="#tab-1">US</a></li>
+                                     <li style="visibility: hidden;"><a href="#tab-2">UK</a></li>
+                                   </ul>
+                                   <div id="tab-1">
+                                        <h3>Available for XBOX 360&reg;, PLAYSTATION&reg; 3 and STEAM&trade;</h3>
+                                        <p>
+                                        CONSOLE DIGITAL UPGRADE:<br/>
+                                        <b>Available Now</b>
+                                        <ul class="retail_links">
+                                                <li><a onclick="_gaq.push(['_trackEvent', 'Order', 'Console-Digital', 'PSN-US']);" href="https://store.sonyentertainmentnetwork.com/#!/en-us/games/addons/ultra-street-fighter-iv/cid=UP0102-BLUS30453_00-SSF400DLC000USF4?smcid=psblog:addons/ultra-street-fighter-iv:up0102-blus30453_00-ssf400dlc000usf4:ps-blog-2014-05-20-playstation-store-update-338" target="_blank"><img src="img/usfiv/PSN_logo.png"/></a></li>
+                                                <li><a onclick="_gaq.push(['_trackEvent', 'Order', 'Console-Digital', 'Gamestop-US']);" href="http://www.gamestop.com/xbox-360/dlc/ultra-street-fighter-iv-upgrade/115222" target="_blank"><img src="img/usfiv/xboxlive_logo.png"/></a></li>
+                                        </ul>
+                                        </p>
+                                        <p>
+                                        CONSOLE RETAIL<br/>
+                                        <b>AUGUST 5, 2014</b>
+                                        <!-- Retail Logos //-->
+                                        <ul class="retail_links">
+                                                <li><a onclick="_gaq.push(['_trackEvent', 'PreOrder', 'Console-Retail', 'Amazon-US']);" href="http://www.amazon.com/dp/B00E44EZPE" target="_blank"><img src="img/usfiv/Amazon_logo.png"/></a></li>
+                                                <li><a onclick="_gaq.push(['_trackEvent', 'PreOrder', 'Console-Retail', 'GameStop-US']);" href="http://www.gamestop.com/browse?nav=16k-3-ultra+street+fighter+IV,28zu0" target="_blank"><img src="img/usfiv/GameStopLogo_BlackRed.png"/></a></li>
+                                        </ul>
+
+                                        </p>
+
+                                        <p>
+                                        PC:<br/>
+                                        <b>AUGUST 8, 2014</b>
+                                        <ul class="retail_links">
+						<li><a onclick="_gaq.push(['_trackEvent', 'PreOrder', 'PC', 'Steam-US']);" href="http://store.steampowered.com/app/301660/" target="_blank"><img src="img/usfiv/steam.png"/></a></li>
+                                        </ul>
+                                        </p>
+                                   </div>
+                                   <div id="tab-2">
+                                        <h3></h3>
+                                        <p></p>
+                                   </div>
+
+                                 </div>
+                        </div>
+
+                </div>
+
+		<div id="facebook-wrap">
+			<h2 id="facebook-header">find us on facebook</h2>
+			<div id="facebook-like-wrap">
+				<iframe src="http://www.facebook.com/plugins/likebox.php?href=http%3A%2F%2Fwww.facebook.com%2Fstreetfighter&amp;width=292&amp;colorscheme=light&amp;show_faces=true&amp;stream=false&amp;header=false&amp;height=250" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:292px; height:250px;background:#FFF;" allowTransparency="false"></iframe>
+			</div>
+			<div id="yt_channels">
+				<a href="http://www.youtube.com/streetfighter" target="_blank"><div id="sf_yt_channel"></div></a>
+				<a href="http://www.youtube.com/capcomfighterstv" target="_blank"><div id="cf_yt_channel"></div></a>
+			</div>
+		</div>
+		<div id="keyfeatures-wrap">
+			<h2 id="keyfeatures-header">Overview</h2>
+			<p id="keyfeatures-p">
+
+				The Street Fighter&reg; IV series evolves to a whole new level with <strong>Ultra Street Fighter&reg; IV</strong> for 
+				PlayStation 3, Xbox 360, and PC. Continuing the tradition of excellence the series is known for, five new characters and six new stages have been added for 
+				even more fighting mayhem, with rebalanced gameplay and original modes topping off this ultimate offering.<br><br>
+ 
+				Available via retail, full download, or digital upgrade, users who purchase the retail or full download version of the game will also receive all 
+				previous costume DLC released for the series (a $40 value), making this the definitive version of Street Fighter IV to check out!<br><br>
+
+				<strong>FEATURES:</strong>
+			</p>
+			<ul id="key-features-list">
+				<li><strong>New Characters:</strong>  Five new characters: Poison, Hugo, Elena, Rolento, and Decapre join the fight, complete with their own unique play styles, bringing the current roster count to a massive 44 characters.</li>
+				<li><strong>New Stages:</strong> Six new battle environments: Pitstop 109, Mad Gear Hideout, Cosmic Elevator, Blast Furnace, Half Pipe, and Jurassic Era Research Facility, have been added for even more visual variety.</li>
+                                <li><strong>Rebalanced Gameplay:</strong> Direct fan feedback was gathered on all of Super Street Fighter IV AE’s original 39 characters and core system mechanics in order to achieve the most balanced Street Fighter ever.</li>
+                                <li><strong>New Modes and Features:</strong> Brand new modes and features further add to the suite of gameplay options.				<ul style="margin-left: 20px; margin-top: 15px; font-size: 85%;">
+
+<li><strong>Team Battle Mode</strong> – allows players to team up in online only, elimination style 3v3 battles.  The health bar carries over from each match, making it the ultimate test of endurance. 
+<li><strong>Online Training Mode</strong> – gives players new options to train together with their friends online.
+<li><strong>Red Focus</strong> – players can now utilize super meter to absorb multiple hitting attacks, allowing them to go on the offensive in situations that were not possible before. 
+<li><strong>Delayed Standing</strong> – creates new mind games and gameplay depth by allowing players to slightly delay their wake up timing. 
+<li><strong>Ultra Combo Double</strong> – provides players the option to use both Ultra Combos during a match, at the cost of reduced damage.
+<li><strong>Edition Select</strong> – duke it out across history, as players can select their favorite version of any character to create dream matchups that will determine who the strongest fighter really is.
+
+				</ul>
+				</li>
+                                <li><strong>Disc and Digital Delivery:</strong> Available as both a downloadable upgrade and full retail product, making it easy for veterans and newcomers to experience the fight of the century.</li>
+                                <li><strong>Complete DLC Costume Offering (retail or full download ver. only):</strong> Consumers who purchase the retail or full download version will also receive all previously released costume DLC for the Street Fighter IV series (a $40 value) for free, making it the most complete offering of the game ever!</li>
+			</ul>
+
+			<p id="keyfeatures-p">
+				<strong>RELEASE INFORMATION:</strong>
+			</p>
+			<ul id="key-features-list"> 
+			<li><strong>PlayStation 3, Xbox 360</strong>
+				<ul id="key-features-list">
+					<li>Digital Upgrade Version: Available Now – $14.99/€14.99</li>
+					<li>Retail & Digital Full Version: August 5, 2014 – $39.99/€29.99</li>
+				</ul>
+			</li>
+			<li><strong>PC</strong>
+				<ul id="key-features-list">
+					<li>Digital Upgrade Version: August 8, 2014 – $14.99/€14.99</li>
+					<li>Digital Full Version: August 8, 2014 – $29.99/€29.99</li>
+				</ul>
+			</li>
+			</ul>
+			<p id="keyfeatures-p"> 
+
+			</p>
+
+		</div>
+		<div id="prodfamily-wrap">
+			<h2 id="prodfamily-header">the street fighter family</h2>
+			<ul id="product-family-list">
+
+                                <li style="margin-left: 115px;"><a href="http://www.capcomprotour.com/"><img src="img/usfiv/cpt-logo.png" style="margin-top: 5px; width: 88px;"></a></li>
+                                <li><a href="https://www.streetfighter.com/sfxtk"><img src="img/ssivae/ssf-logo-2.png"></a></li>
+				<li><a href="https://www.streetfighter.com/sf3s"><img src="img/sfxtk/footer-sfiii.gif" style="margin-top: 20px; width: 130px;"></a></li>
+                                <li><a href="https://www.streetfighter.com/flash#/sfhd"><img src="img/ssivae/ssf-logo-5.png"></a></li>
+                                <li><a href="https://www.streetfighter.com/ssfiv3d"><img src="img/ssivae/ssf-logo-1.png"></a></li>
+			</ul>
+		</div>
+	</div>	
+</div>
+<div id="footer-wrap">
+	<div id="footer-images">
+		<ul class="footer-list">
+			<li><a href="http://www.xbox.com/" target="_blank"><img src="img/sfxtk/footer-xbox.gif" alt="footer-xbox" /></a></li>
+                        <li><a href="http://www.playstation.com/"><img src="img/ssivae/ps3-1stparty.png"></a></li>
+			<li><a href="http://www.playstation.com/" target="_blank"><img src="img/sfxtk/footer-psn.gif"></a></li>
+			<li><a href="http://www.steampowered.com/" target="_blank"><img src="img/usfiv/steam_powered.png"></a></li>
+		</ul>
+		<ul class="footer-list" id="last">
+			<li><a href="http://www.esrb.org/"><img src="img/usfiv/rating.png"></a></li>
+			<li><a href="http://www.capcom.com/"><img src="img/ssivae/capcom-log.png"></a></li>
+			<li><script language="JavaScript1.1" src="http://www.capcom.com/js/esrb_privacy.js"></script></li>
+		</ul>
+		<div id="footer-copy">&copy;CAPCOM U.S.A., INC. ALL RIGHTS RESERVED. "PlayStation", the "PS" Family logo and "PS3" are registered trademarks and the PlayStation Network logo is a trademark of Sony Computer Entertainment Inc. Kinect, Xbox, Xbox 360, Xbox LIVE, and the Xbox logos are trademarks of the Microsoft group of companies and are used under license from Microsoft. &copy;2013 Valve Corporation. Steam and the Steam logo are trademarks and/or registered trademarks of Valve Corporation in the U.S. and/or other countries. <a href="http://www.capcom.com/capcom/legal_privacy/legal.php">LEGAL NOTICE</a> <a href="http://www.capcom.com/capcom/legal_privacy/privacy.html">PRIVACY POLICY</a> </div>
+	</div>
+</div>
+	
+
+<!-- Java -->
+<!-- Google Code for Street Fighter HomePage -->
+<!-- Remarketing tags may not be associated with personally identifiable information or placed on pages related to sensitive categories. For instructions on adding this tag and more information on the above requirements, read the setup guide: google.com/ads/remarketingsetup -->
+<script type="text/javascript">
+/* <![CDATA[ */
+var google_conversion_id = 1002222276;
+var google_conversion_label = "MF8jCKzbmAMQxOXy3QM";
+var google_custom_params = window.google_tag_params;
+var google_remarketing_only = true;
+/* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+<div style="display:inline;">
+<img height="1" width="1" style="border-style:none;" alt="" src="//googleads.g.doubleclick.net/pagead/viewthroughconversion/1002222276/?value=0&amp;label=MF8jCKzbmAMQxOXy3QM&amp;guid=ON&amp;script=0"/>
+</div>
+</noscript>
+
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.5.1/jquery.js"></script> 
+<script>!window.jQuery && document.write(unescape('%3Cscript src="js/jquery-1.5.1.js"%3E%3C/script%3E'))</script> 
+<script type="text/javascript" src="js/swfobject.js"></script>
+<script src="js/modernizr-1.7.min.js"></script>
+<script type="text/javascript" src="js/ssfivae.js"></script>
+<script type="text/javascript">var addthis_config = {"data_track_clickback":false};</script>
+<script type="text/javascript" src="http://s7.addthis.com/js/250/addthis_widget.js#pubid=ammirati"></script>
+<!--[if lt IE 7 ]>
+	<script src="js/dd_belatedpng.js"></script>
+	<script> DD_belatedPNG.fix('img, .png_bg');</script>
+<![endif]-->
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta
+      name="description"
+      content="Dive into the world of Street Fighter. Get all of the latest news about the series and eSports updates here!"
+    />
+    <meta name="keywords" content="Street Fighter,CAPCOM" />
+    <title>Street Fighter Series | CAPCOM</title>
+    <!-- SP -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <!-- OGP -->
+    <meta property="og:site_name" content="Street Fighter Series" />
+    <meta property="og:title" content="Street Fighter Series | CAPCOM" />
+    <meta
+      property="og:description"
+      content="Dive into the world of Street Fighter. Get all of the latest news about the series and eSports updates here!"
+    />
+    <meta property="og:image" content="https://www.streetfighter.com/assets/images/sns.jpg" />
+    <meta property="og:url" content="https://www.streetfighter.com/en/" />
+    <meta property="og:type" content="website" />
+    <!-- Twitter-->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <link rel="alternate" hreflang="ja" href="https://www.streetfighter.com/ja/">
+    <link rel="alternate" hreflang="en" href="https://www.streetfighter.com/en/">
+    
+    <!-- font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;400;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:wght@400;700&display=swap" rel="stylesheet" />
+    <!-- load files -->
+    <link rel="stylesheet" href="https://www.capcom-games.com/common/css/titlefooter.css">
+    <link rel="stylesheet" href="assets/css/bundle.css" />
+
+    <link rel="shortcut icon" href="assets/images/favicon.ico" />
+    <link rel="apple-touch-icon-precomposed" href="assets/images/icon.png" />
+
+    <script src="assets/js/lib/gtm.js"></script>
+
+  </head>
+  <body>
+    <div id="wrapper">
+      <article id="contents">
+        <section id="contents__404" class="content_box">
+          <h1><img src="assets/images/logo_404.png" alt="Street Fighter SERIES OFFICIAL WEBSITE" />
+          </h1>
+          <p><img src="assets/images/text_404.png" alt="404 PAGE NOT FOUND"></p>
+          <a href="/">TOP</a>
+        </section>
+      </article>
+      <div id="bg" class="page__404">
+        <div id="bg_sf">
+          <span class="top"></span>
+          <span class="btm"></span>
+        </div>
+        <div id="bg_left"><span></span></div>
+        <div id="bg_right"><span></span></div>
+      </div>
+    </div>
+    <footer id="title_footer"class="ft-gl ft-pp-us" ></footer>
+  </body>
+</html>
